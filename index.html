@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shoreline Auto Detailing</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    line-height:1.6;
+    color:#333;
+    background:#fff;
+}
+
+header{
+    background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:10px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    margin-bottom:25px;
+    font-size:1.2rem;
+}
+
+.btn{
+    display:inline-block;
+    background:#0a84ff;
+    color:white;
+    padding:14px 30px;
+    text-decoration:none;
+    border-radius:50px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#0066cc;
+}
+
+section{
+    padding:80px 10%;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#111;
+}
+
+.about{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#f8f8f8;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#0a84ff;
+}
+
+.why{
+    max-width:800px;
+    margin:auto;
+}
+
+.why ul{
+    list-style:none;
+}
+
+.why li{
+    margin:15px 0;
+    font-size:1.1rem;
+}
+
+.contact{
+    background:#111;
+    color:white;
+    text-align:center;
+}
+
+.contact h2{
+    color:white;
+}
+
+footer{
+    background:#000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.5rem;
+}
+
+.hero p{
+    font-size:1rem;
+}
+
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="hero">
+        <div>
+            <h1>Shoreline Auto Detailing</h1>
+            <p>
+                Professional auto detailing throughout Rhode Island.
+                From deep interior cleaning to showroom-quality exterior finishes,
+                we help keep your vehicle looking its best year-round.
+            </p>
+            <a href="#contact" class="btn">Get a Free Quote</a>
+        </div>
+    </div>
+</header>
+
+<section>
+    <h2>About Us</h2>
+
+    <div class="about">
+        <p>
+            Shoreline Auto Detailing proudly serves customers throughout Rhode Island.
+            We focus on quality workmanship, attention to detail, and customer satisfaction
+            on every vehicle we touch.
+        </p>
+
+        <br>
+
+        <p>
+            We know your vehicle is more than transportation. It's something you rely
+            on every day and something you take pride in. That's why we focus on the
+            details that many shops overlook. Our goal is to leave every vehicle cleaner,
+            shinier, and better protected than when it arrived.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Our Services</h2>
+
+    <div class="services">
+
+        <div class="card">
+            <h3>Exterior Detail</h3>
+            <p>
+                Hand wash, wheel cleaning, tire shine, wax protection,
+                and a deep clean that restores your vehicle's shine.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Interior Detail</h3>
+            <p>
+                Deep vacuuming, stain removal, dashboard treatment,
+                window cleaning, and attention to every corner.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Full Detail Package</h3>
+            <p>
+                Complete interior and exterior detailing for drivers
+                who want their vehicle looking its very best.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Paint Protection</h3>
+            <p>
+                Long-lasting protection that helps keep your vehicle
+                cleaner and preserves its finish.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Why Choose Shoreline Auto Detailing?</h2>
+
+    <div class="why">
+        <ul>
+            <li>✓ Locally owned and operated</li>
+            <li>✓ Attention to detail on every vehicle</li>
+            <li>✓ Professional-grade products</li>
+            <li>✓ Honest pricing and reliable service</li>
+            <li>✓ Customer satisfaction comes first</li>
+        </ul>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <p>Ready to bring your vehicle back to life?</p>
+
+    <br>
+
+    <p><strong>Phone:</strong> (774) 737-8373</p>
+    <p><strong>Email:</strong> info@shorelineautodetailing.com</p>
+    <p><strong>Location:</strong> Rhode Island</p>
+
+    <br><br>
+
+    <a href="tel:7747378373" class="btn">
+        Call Now
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Shoreline Auto Detailing. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
